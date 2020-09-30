@@ -1,0 +1,2 @@
+- [Home](https://github.com/linxsbox/ImTheCat/wiki/Home)
+- [生成组件模板](https://github.com/linxsbox/ImTheCat/wiki/CTPL)
